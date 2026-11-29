@@ -46,6 +46,7 @@
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2090-k-radius-subarray-averages](https://github.com/MansiTechie/DSA_Problems/tree/master/2090-k-radius-subarray-averages) |
 ## Binary Search
 |  |
 | ------- |
@@ -148,6 +149,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MansiTechie/DSA_Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2090-k-radius-subarray-averages](https://github.com/MansiTechie/DSA_Problems/tree/master/2090-k-radius-subarray-averages) |
 ## Greedy
 |  |
 | ------- |
