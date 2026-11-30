@@ -47,6 +47,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1642-furthest-building-you-can-reach](https://github.com/MansiTechie/DSA_Problems/tree/master/1642-furthest-building-you-can-reach) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1898-maximum-number-of-removable-characters](https://github.com/MansiTechie/DSA_Problems/tree/master/1898-maximum-number-of-removable-characters) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2090-k-radius-subarray-averages](https://github.com/MansiTechie/DSA_Problems/tree/master/2090-k-radius-subarray-averages) |
 ## Binary Search
@@ -69,6 +70,7 @@
 | [1208-get-equal-substrings-within-budget](https://github.com/MansiTechie/DSA_Problems/tree/master/1208-get-equal-substrings-within-budget) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/MansiTechie/DSA_Problems/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1898-maximum-number-of-removable-characters](https://github.com/MansiTechie/DSA_Problems/tree/master/1898-maximum-number-of-removable-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 | [1208-get-equal-substrings-within-budget](https://github.com/MansiTechie/DSA_Problems/tree/master/1208-get-equal-substrings-within-budget) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MansiTechie/DSA_Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/MansiTechie/DSA_Problems/tree/master/1657-determine-if-two-strings-are-close) |
+| [1898-maximum-number-of-removable-characters](https://github.com/MansiTechie/DSA_Problems/tree/master/1898-maximum-number-of-removable-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -291,6 +294,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/MansiTechie/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/MansiTechie/DSA_Problems/tree/master/0455-assign-cookies) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/MansiTechie/DSA_Problems/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1898-maximum-number-of-removable-characters](https://github.com/MansiTechie/DSA_Problems/tree/master/1898-maximum-number-of-removable-characters) |
 ## Queue
 |  |
 | ------- |
