@@ -46,6 +46,7 @@
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2090-k-radius-subarray-averages](https://github.com/MansiTechie/DSA_Problems/tree/master/2090-k-radius-subarray-averages) |
 ## Binary Search
 |  |
@@ -161,6 +162,7 @@
 | [0605-can-place-flowers](https://github.com/MansiTechie/DSA_Problems/tree/master/0605-can-place-flowers) |
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Backtracking
 |  |
 | ------- |
@@ -247,6 +249,7 @@
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
 | [1657-determine-if-two-strings-are-close](https://github.com/MansiTechie/DSA_Problems/tree/master/1657-determine-if-two-strings-are-close) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
