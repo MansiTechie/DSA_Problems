@@ -45,6 +45,7 @@
 | [1235-maximum-profit-in-job-scheduling](https://github.com/MansiTechie/DSA_Problems/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1642-furthest-building-you-can-reach](https://github.com/MansiTechie/DSA_Problems/tree/master/1642-furthest-building-you-can-reach) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2090-k-radius-subarray-averages](https://github.com/MansiTechie/DSA_Problems/tree/master/2090-k-radius-subarray-averages) |
@@ -161,6 +162,7 @@
 | [0561-array-partition](https://github.com/MansiTechie/DSA_Problems/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/MansiTechie/DSA_Problems/tree/master/0605-can-place-flowers) |
 | [1402-reducing-dishes](https://github.com/MansiTechie/DSA_Problems/tree/master/1402-reducing-dishes) |
+| [1642-furthest-building-you-can-reach](https://github.com/MansiTechie/DSA_Problems/tree/master/1642-furthest-building-you-can-reach) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/MansiTechie/DSA_Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/MansiTechie/DSA_Problems/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Backtracking
@@ -257,6 +259,7 @@
 | [0239-sliding-window-maximum](https://github.com/MansiTechie/DSA_Problems/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/MansiTechie/DSA_Problems/tree/master/0295-find-median-from-data-stream) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/MansiTechie/DSA_Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1642-furthest-building-you-can-reach](https://github.com/MansiTechie/DSA_Problems/tree/master/1642-furthest-building-you-can-reach) |
 ## Quickselect
 |  |
 | ------- |
